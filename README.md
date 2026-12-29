@@ -24,9 +24,7 @@ Run the tests: `cd backend && python -m unittest discover -s tests -v`
 > pages call `/api/...` on the same origin.
 
 
-## Improvements in this version
-
-## Operations added in this upgrade
+## Current capabilities
 
 - Pickup slots with service areas, capacity limits, and transactional booking.
 - Ownership checks prevent users from booking another user's submission.
@@ -66,10 +64,7 @@ Operations provides the broader read-and-monitor workspace.
 
 ## Verification status
 
-The current repository is synchronized with `origin/main`. The complete backend
-regression suite passes with 42 tests, including authentication, authorization,
-status transitions, distributor assignments, certificates, QR verification,
-security controls, migrations and health checks.
+The repository currently documents a 42-test backend regression suite covering authentication, authorization, workflow transitions, distributor assignments, certificates, QR verification, security controls, migrations and health checks. Run the test command above against the exact commit you intend to release; this README does not imply that tests were executed during every documentation update.
 
 ## Deployment checklist
 
